@@ -72,7 +72,7 @@ FAM_FR = {
  "rail": ("Signalisation ferroviaire", "Trafic et ferroviaire : câbles de signalisation ferroviaire",
    "Câbles de signalisation et de communication ferroviaires, conçus selon les spécifications de votre projet."),
  "fire-alarm": ("Alarme incendie", "Alarme incendie et sécurité : câbles d'alarme incendie",
-   "Câble d'alarme incendie rouge, résistant au feu pendant 120 minutes, pour les circuits d'alarme, de détection et de sonorisation."),
+   "Câble rouge sans halogène, à faible dégagement de fumées, pour les circuits d'alarme, de détection et de sonorisation."),
  "security-multicore": ("Contrôle d'accès et alarme", "Alarme incendie et sécurité : contrôle d'accès et alarme",
    "Câbles multiconducteurs et en 8 pour le contrôle d'accès, les équipements de porte, les centrales d'alarme, les sirènes et les interphones."),
  "cctv": ("Composite", "Alarme incendie et sécurité : câbles composites",
