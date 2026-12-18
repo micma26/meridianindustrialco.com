@@ -20,81 +20,133 @@ PROPS_FR = {"Steel-wire armour": "Armure en fils d'acier", "Steel-tape armour": 
 
 # id: (sidebar, title, description)
 FAM_FR = {
- "blasting": ("Fil de tir", "Fil de tir",
-   "Fil à paire torsadée pour relier les détonateurs et le matériel de tir, en mine à ciel ouvert et souterraine. "
+ "blasting": ("Câbles de tir", "Câbles de tir",
+   "Fil de liaison et ligne de tir pour les détonateurs et le matériel de tir, en mine à ciel ouvert et souterraine. "
    "Chaque tir en consomme, vous en recommandez donc régulièrement. Envoyez-nous vos prévisions de tir et nous planifions l'approvisionnement."),
  "power": ("Câbles armés", "Câbles d'énergie armés",
    "Câbles d'énergie armés pour les mines, les usines et les réseaux électriques, unipolaires et multipolaires, cuivre ou aluminium, "
    "de Elegar-Kerpen, partenaire de Garland. Fabriqués selon votre tension, section et armure. Envoyez-nous votre cahier des charges."),
- "ic-swa": ("Armé (SWA)", "Instrumentation et contrôle : armé (SWA)",
-   "Câble multipaire armé en fils d'acier pour les parcours extérieurs, l'enfouissement et les zones exposées de la mine. "
-   "Écran aluminium individuel et général avec protection SWA."),
- "ic-screened": ("À écran (IND+OAS)", "Instrumentation et contrôle : à écran (IND+OAS)",
-   "Câble multipaire à écran individuel et général pour le contrôle de procédé et la mesure dans les bâtiments et salles de contrôle. "
-   "Garde des signaux propres dans les environnements à fort bruit électrique."),
- "ic-triad": ("Multitriade", "Instrumentation et contrôle : multitriade",
-   "Câble à triades torsadées pour thermocouples, sondes RTD et boucles 4-20 mA. "
-   "Les écrans individuels et général évitent les interférences sur les longs parcours en usine de procédé."),
- "ic-aw": ("Industrie lourde (AW)", "Instrumentation et contrôle : industrie lourde (série AW)",
-   "Câble d'instrumentation armé avec écran individuel, écran aluminium général et SWA. "
-   "Conçu pour les mines souterraines et les usines chimiques."),
+ "ic-05": ("Paires à écran, 0,5 mm²", "Instrumentation et contrôle : paires à écran, 0,5 mm²",
+   "Câble multipaire à écran général en feuillard pour le contrôle de procédé, la mesure et les boucles de capteurs, en usine et en salle de contrôle. "
+   "Présenté en tourets de 1000 m. Tourets de 100 m et 500 m également disponibles pour la plupart des sections."),
+ "ic-15": ("Paires à écran, 1,5 mm²", "Instrumentation et contrôle : paires à écran, 1,5 mm²",
+   "Câble multipaire à conducteurs plus forts pour les longs parcours et les circuits de commande à courant plus élevé. Écran général en feuillard."),
+ "ic-triad": ("Triades", "Instrumentation et contrôle : triades",
+   "Câble à triades torsadées pour thermocouples, sondes RTD et boucles 4-20 mA."),
+ "ic-armoured": ("Armé", "Instrumentation et contrôle : armé",
+   "Câble à paires et triades armé en fils d'acier pour l'enfouissement, les parcours extérieurs, les mines souterraines et les usines chimiques. "
+   "Fabriqué en usine selon votre liste de sections et d'écrans."),
  "ic-icon": ("Gamme ICON", "Instrumentation et contrôle : gamme ICON",
-   "Câbles d'instrumentation et de contrôle standard et sur mesure de la gamme ICON d'Elegar-Kerpen. Envoyez-nous votre cahier des charges."),
+   "Câbles d'instrumentation et de contrôle standard et sur mesure de la gamme ICON d'Elegar-Kerpen, pour les conditions difficiles. Envoyez-nous votre cahier des charges."),
  "data-multicore": ("Multiconducteur à écran", "Données et réseaux : multiconducteur à écran",
-   "Câble multiconducteur à écran pour le SCADA, les communications du site et le câblage des systèmes de contrôle. De 4 à 36 conducteurs."),
+   "Câble multiconducteur à écran pour le SCADA, les communications du site et le câblage des systèmes de contrôle."),
  "data-multipair": ("Multipaire à écran", "Données et réseaux : multipaire à écran",
-   "Câble multipaire à écran pour les réseaux et communications du site. Versions à écran individuel et général pour les zones perturbées."),
+   "Câble multipaire à écran pour les réseaux et communications du site."),
+ "data-rs485": ("RS485", "Données et réseaux : RS485",
+   "Câble RS485 à écran pour les appareils de terrain, compteurs et automates. Versions pour pose enterrée."),
  "data-cat6a": ("Cat6A résistant au feu", "Données et réseaux : Cat6A résistant au feu",
    "Câble de données Cat6A qui continue de fonctionner dans un incendie. Testé pour l'intégrité du circuit selon IEC 60331-23 pendant 120 minutes."),
  "data-lan": ("Cat6 et Cat6A LSZH", "Données et réseaux : Cat6 et Cat6A, peu de fumées",
-   "Câble réseau pour salles de contrôle, bâtiments d'usine et bureaux, avec gaine sans halogène à faible dégagement de fumées."),
- "data-external": ("Extérieur, rempli de gel", "Données et réseaux : extérieur, rempli de gel",
-   "Câble de données et de communication extérieur rempli de gel pour bloquer l'eau, pour fourreaux enterrés et longs parcours extérieurs."),
- "fibre": ("Fibre armée", "Dorsale fibre : fibre armée",
-   "Fibre armée pour les dorsales de site, en fourreau ou en pose directe enterrée. Versions monomodes présentées. "
-   "Multimode OM3 et OM4, et jusqu'à 144 fibres en versions non métalliques, sur demande."),
+   "Câble réseau pour salles de contrôle, bâtiments d'usine et bureaux, avec gaine sans halogène à faible dégagement de fumées. "
+   "Gris présenté. Autres couleurs de gaine disponibles."),
+ "data-external": ("Extérieur et armé", "Données et réseaux : extérieur et armé",
+   "Câbles de données et de communication extérieurs pour fourreaux enterrés et longs parcours extérieurs. "
+   "Le remplissage de gel bloque l'eau. Une référence Cat6 ajoute une armure en fils d'acier pour la pose directe enterrée."),
+ "data-coax": ("Radio et coaxial", "Données et réseaux : radio et coaxial",
+   "Coaxial à faibles pertes pour la radio du site, les antennes et les liaisons sans fil, et coaxial 75 ohms pour la vidéo."),
+ "fibre": ("Fibre extérieure", "Dorsale fibre : extérieure à tubes libres",
+   "Fibre à tubes libres avec gaine PE et nylon pour les dorsales de site en fourreau."),
+ "fibre-armoured": ("Fibre armée", "Dorsale fibre : fibre armée",
+   "Fibre armée pour la pose directe enterrée et les parcours exposés entre la fosse, l'usine et le puits."),
+ "fibre-micro": ("Micro tubes libres", "Dorsale fibre : micro tubes libres",
+   "Fibre extérieure compacte pour les fourreaux encombrés. Les versions FRP ajoutent un renfort en fibre de verre pour les tirages plus longs."),
  "fibre-fire": ("Fibre résistante au feu", "Dorsale fibre : fibre résistante au feu",
    "Fibre qui maintient une liaison de communication en cas d'incendie. Résistance au feu selon IEC 60331-25 pendant 120 minutes."),
- "control-room": ("Câbles et cordons", "Salle de contrôle : câbles de données et cordons de brassage",
-   "Câbles de données et cordons de brassage sans halogène, là où le réseau se rejoint. "
+ "control-room": ("Fibre intérieure et cordons", "Salle de contrôle : fibre intérieure et cordons de brassage",
+   "Fibre à structure serrée sans halogène et cordons de brassage, là où le réseau se rejoint. "
    "Pour le Cat6A et la fibre résistants au feu, voir Données et réseaux et Dorsale fibre."),
- "hardware": ("Baies et boîtiers", "Également fournis : baies, coffrets et boîtiers d'épissure",
+ "hardware": ("Baies et tiroirs optiques", "Également fournis : baies, tiroirs optiques et coffrets",
    "Du matériel, pas du câble. Nous le fournissons avec votre commande de câbles pour raccorder et protéger le réseau, du tiroir optique au coffret de terrain."),
  "traffic": ("Boucles de détection", "Trafic et ferroviaire : câbles de boucle de détection",
    "Câbles pour les boucles de détection de véhicules et les feux de signalisation sur routes, pistes de roulage, barrières et accès de tunnels."),
  "rail": ("Signalisation ferroviaire", "Trafic et ferroviaire : câbles de signalisation ferroviaire",
-   "Câbles de signalisation et de communication ferroviaires. Garland conçoit aussi des câbles ferroviaires selon les spécifications de votre projet."),
+   "Câbles de signalisation et de communication ferroviaires, conçus selon les spécifications de votre projet."),
  "fire-alarm": ("Alarme incendie", "Alarme incendie et sécurité : câbles d'alarme incendie",
    "Câble d'alarme incendie rouge, résistant au feu pendant 120 minutes, pour les circuits d'alarme, de détection et de sonorisation."),
- "cctv": ("Vidéosurveillance et coaxial", "Alarme incendie et sécurité : vidéosurveillance et coaxial",
-   "Câbles coaxiaux et composites pour caméras de vidéosurveillance, transportant vidéo et alimentation dans un seul câble."),
- "security-multicore": ("Contrôle d'accès", "Alarme incendie et sécurité : contrôle d'accès et alarme",
-   "Câble multiconducteur à écran pour le contrôle d'accès, les équipements de porte, les centrales d'alarme et les interphones."),
+ "security-multicore": ("Contrôle d'accès et alarme", "Alarme incendie et sécurité : contrôle d'accès et alarme",
+   "Câbles multiconducteurs et en 8 pour le contrôle d'accès, les équipements de porte, les centrales d'alarme, les sirènes et les interphones."),
+ "cctv": ("Composite", "Alarme incendie et sécurité : câbles composites",
+   "Plusieurs câbles sous une même gaine : un seul tirage pour une caméra ou une porte. Pour le coaxial, voir Données et réseaux."),
 }
 
 # Whole-row overrides where the phrase rules would read badly
 ROW_FR = {
- "Cat6A patch cords, LSZH, made to length": "Cordons de brassage Cat6A, sans halogène, à la longueur",
- "Armoured patch cords, made to order": "Cordons de brassage armés, sur commande",
- "Pre-terminated fibre assemblies, single and multimode, made to order": "Fibre préconnectorisée, monomode et multimode, sur commande",
+ # built to order
+ "Other reel lengths": "Autres longueurs de touret",
  "LV armoured power cable, single and multicore": "Câble d'énergie armé BT, unipolaire et multipolaire",
  "MV armoured power cable": "Câble d'énergie armé MT",
  "Power cable for grid and distribution networks, copper or aluminium, built to your voltage": "Câble d'énergie pour réseaux électriques et de distribution, cuivre ou aluminium, selon votre tension",
+ "Multi-triad with individual and overall screen, for long runs in noisy plant areas": "Multitriade à écran individuel et général, pour les longs parcours en zone perturbée",
+ "Armoured multipair, overall screen, PVC/SWA/PVC": "Multipaire armé, écran général, PVC/SWA/PVC",
+ "Armoured multipair and multi-triad, individual and overall screen (AW series)": "Multipaire et multitriade armés, écran individuel et général (série AW)",
+ "100m reels": "Tourets de 100 m",
+ "Underground telephone cable, 10 to 100 pair, jelly filled": "Câble téléphonique enterré, de 10 à 100 paires, rempli de gel",
+ "Higher fibre counts": "Nombres de fibres plus élevés",
+ "Armoured fibre, single mode and multimode, other fibre counts": "Fibre armée, monomode et multimode, autres nombres de fibres",
+ "Non-metallic armoured fibre for high fibre counts": "Fibre armée non métallique pour les grands nombres de fibres",
+ "Fire-rated fibre, 12 fibres, single mode, OM3 or OM4": "Fibre résistante au feu, 12 fibres, monomode, OM3 ou OM4",
+ "Cat6A patch cords, LSZH, made to length": "Cordons de brassage Cat6A, sans halogène, à la longueur",
+ "Armoured patch cords": "Cordons de brassage armés",
+ "Pre-terminated fibre assemblies, single and multimode": "Fibre préconnectorisée, monomode et multimode",
  "Fibre splice closures, 24 to 1,152 fibres": "Boîtiers d'épissure fibre, de 24 à 1 152 fibres",
  "IP65 enclosures, rack mount or DIN rail, sized to order": "Coffrets IP65, montage en baie ou sur rail DIN, dimensionnés sur mesure",
+ "Multicore traffic signal cable, built to your core count and colour code": "Câble multiconducteur de signalisation routière, selon votre nombre de conducteurs et code couleur",
+ "Rail signalling cable, multicore, PVC/PVC": "Câble de signalisation ferroviaire, multiconducteur, PVC/PVC",
+ "Rail communications cable, multipair, overall screen, PE/PVC": "Câble de communication ferroviaire, multipaire, écran général, PE/PVC",
+ "Fire alarm cable, 2 core 1.0mm²": "Câble d'alarme incendie, 2 conducteurs 1,0 mm²",
+ "Fire alarm cable with overall screen": "Câble d'alarme incendie à écran général",
+ "500m drums": "Tourets de 500 m",
+ "RG59 coax + power composite for analogue CCTV": "Composite coaxial RG59 + alimentation pour vidéosurveillance analogique",
+ # standard lines
  "1RU sliding fibre panel (FOBOT), 24/48 fibres, black": "Tiroir optique coulissant 1U (FOBOT), 24/48 fibres, noir",
- "Rodent-proof rear plates for MT30903B, set of 2": "Plaques arrière anti-rongeurs pour MT30903B, lot de 2",
- "Rack mount sliding drawer fibre panel (FOBOT), 48 ports": "Tiroir optique coulissant en baie (FOBOT), 48 ports",
- "Wall cabinet, 6RU, 600mm deep, glass door": "Coffret mural 6U, profondeur 600 mm, porte vitrée",
- "Floor rack, 27U, 600 x 600mm, glass front, metal rear, complete": "Baie au sol 27U, 600 x 600 mm, façade vitrée, arrière métal, complète",
- "Floor rack, 45U, 600 x 800mm, glass front, metal rear, complete": "Baie au sol 45U, 600 x 800 mm, façade vitrée, arrière métal, complète",
- "Server rack, 45U, 800 x 1000mm, mesh front and rear, complete": "Baie serveur 45U, 800 x 1000 mm, portes perforées avant et arrière, complète",
- "Composite CCTV cable, RG59 coax + 2 core 24/0.20mm power, 250m": "Câble composite vidéosurveillance, coaxial RG59 + alimentation 2 conducteurs 24/0,20 mm, 250 m",
- "Composite CCTV cable, RG59 coax + 2 core 24/0.20mm power, black, 250m": "Câble composite vidéosurveillance, coaxial RG59 + alimentation 2 conducteurs 24/0,20 mm, noir, 250 m",
+ "1RU fixed fibre panel (FOBOT), 24/48 fibres, black": "Tiroir optique fixe 1U (FOBOT), 24/48 fibres, noir",
+ "Outdoor fibre wall box, 6 fibres, IP55": "Boîtier mural fibre extérieur, 6 fibres, IP55",
+ "Wall cabinet, 6RU, 600 x 600mm, glass door": "Coffret mural 6U, 600 x 600 mm, porte vitrée",
+ "Wall cabinet, 12RU, 600 x 600mm, glass door": "Coffret mural 12U, 600 x 600 mm, porte vitrée",
+ "Wall cabinet, 18RU, 600 x 600mm, glass door, swing frame": "Coffret mural 18U, 600 x 600 mm, porte vitrée, châssis pivotant",
+ "Floor rack, 27RU, 600 x 600mm, glass front, metal rear": "Baie au sol 27U, 600 x 600 mm, façade vitrée, arrière métal",
+ "Floor rack, 42RU, 600 x 800mm, glass front, metal rear": "Baie au sol 42U, 600 x 800 mm, façade vitrée, arrière métal",
+ "Floor rack, 45RU, 600 x 800mm, glass front, metal rear": "Baie au sol 45U, 600 x 800 mm, façade vitrée, arrière métal",
+ "Server rack, 45RU, 800 x 1000mm, mesh front and rear": "Baie serveur 45U, 800 x 1000 mm, portes perforées avant et arrière",
+ "Shot fire cable, 2 core 30/0.24mm, flexible, PVC, 100m": "Câble de tir, 2 conducteurs 30/0,24 mm, souple, PVC, 100 m",
+ "Composite, Cat5e + figure-8 24/0.20mm power, black, 250m": "Composite, Cat5e + alimentation en 8 24/0,20 mm, noir, 250 m",
+ "Composite security cable, 6 core screened + 4 core + 6 core + figure-8, 200m": "Câble composite de sécurité, 6 conducteurs à écran + 4 conducteurs + 6 conducteurs + câble en 8, 200 m",
+ "Composite security cable, 2 pair IS + 4 core + 6 core + figure-8, 200m": "Câble composite de sécurité, 2 paires à écran individuel + 4 conducteurs + 6 conducteurs + câble en 8, 200 m",
+ "Figure-8, 24/0.20mm, black/white, 500m": "Câble en 8, 24/0,20 mm, noir/blanc, 500 m",
+ "Cat7 and Cat6A, S/FTP, 23 AWG, LSZH, grey, 305m": "Cat7 et Cat6A, S/FTP, 23 AWG, sans halogène, gris, 305 m",
 }
 
 PHRASES = [
- (r"Shot Fire Cable", "Câble de tir"),
+ (r"Shot fire cable", "Câble de tir"),
+ (r"individual and overall screen", "écran individuel et général"),
+ (r"individual screen", "écran individuel"),
+ (r"overall screen", "écran général"),
+ (r"Multi-pair", "Multipaire"), (r"Multi-triad", "Multitriade"), (r"Multi-conductor", "Multiconducteur"),
+ (r"figure-8", "en 8"),
+ (r"red/white", "rouge/blanc"), (r"white/red", "blanc/rouge"),
+ (r"Security cable", "Câble de sécurité"),
+ (r"Tight buffer fibre", "Fibre à structure serrée"),
+ (r"micro loose tube", "micro tubes libres"), (r"outdoor loose tube", "extérieure à tubes libres"),
+ (r"OS2 single mode G652\.D", "monomode OS2 G652.D"), (r"single mode G652\.D", "monomode G652.D"),
+ (r"OS2 single mode", "monomode OS2"), (r"single mode", "monomode"),
+ (r"underground", "pose enterrée"),
+ (r"low loss", "faibles pertes"), (r"wireless", "sans fil"), (r"RF400 type", "type RF400"),
+ (r"Coax,", "Coaxial,"), (r"(\d+) ohm", r"\1 ohms"),
+ (r"poly/poly", "poly/poly"), (r", poly,", ", polyéthylène,"),
+ (r"LSZH", "sans halogène"),
+ (r"yellow", "jaune"), (r"violet", "violet"),
+ (r"^Fibre,", "Fibre,"),
+ (r"(\d+) fibres", r"\1 fibres"),
  (r"Individual \+ Collective Screen", "écran individuel + général"),
  (r"Individual Screen", "écran individuel"),
  (r"Braided Screen", "écran tressé"),
@@ -119,9 +171,9 @@ PHRASES = [
  (r"quad screen", "quadruple écran"), (r"84% braid", "tresse 84 %"),
  (r"^Cable (\d)", r"Câble \1"),
  (r"\b1 Pair\b|\b1 pair\b", "1 paire"), (r"\b(\d+) Pair\b|\b(\d+) pair\b", lambda m: f"{m.group(1) or m.group(2)} paires"),
- (r"\b1 Triad\b", "1 triade"), (r"\b(\d+) Triad\b", r"\1 triades"),
+ (r"\b1 [Tt]riad\b", "1 triade"), (r"\b(\d+) [Tt]riad\b", r"\1 triades"),
  (r"\b1 Core\b|\b1 core\b", "1 conducteur"), (r"\b(\d+) Core\b|\b(\d+) core\b", lambda m: f"{m.group(1) or m.group(2)} conducteurs"),
- (r"\bScreened\b", "à écran"), (r"\bblack\b", "noir"), (r"\bgrey\b", "gris"), (r"\bblue\b", "bleu"), (r"\bred\b", "rouge"),
+ (r"\b[Ss]creened\b", "à écran"), (r"\bblack\b", "noir"), (r"\bgrey\b", "gris"), (r"\bblue\b", "bleu"), (r"\bred\b", "rouge"),
  (r"(\d)\.(\d)", r"\1,\2"),
  (r"(\d)(mm²|mm|m)(?![A-Za-z])", r"\1 \2"),
 ]
@@ -142,6 +194,7 @@ def build():
         f["side"], f["title"], f["desc"] = FAM_FR[f["id"]]
         f["props"] = [PROPS_FR[p] for p in f["props"]]
         f["rows"] = [(p, row_fr(d)) for p, d in f["rows"]]
+        f["bto"] = [row_fr(d) for d in f.get("bto", [])]
     fams = "".join(bp.family_html(f) for f in bp.FAMILIES)
     page = bp.PAGE
     # swap the generated blocks
@@ -164,7 +217,7 @@ def build():
      ('Contact us.</a> Garland builds to order.', 'Contactez-nous.</a> Garland fabrique sur mesure.'),
      ('<th>Part No.</th><th>Description</th><th>Enquire</th>', '<th>Référence</th><th>Description</th><th>Demande</th>'),
      ('class="enquire-link">Enquire</a>', 'class="enquire-link">Demander</a>'),
-     ('<td class="td-part td-req">On request</td>', '<td class="td-part td-req">Sur demande</td>'),
+     ('<td class="td-part td-req">Built to order</td>', '<td class="td-part td-req">Sur commande</td>'),
      ('?subject=Enquiry: ', '?subject=Demande : '),
      ('<h2>Need a specification outside this range?<br><em>Garland builds to order.</em></h2>',
       f'<h2>Besoin d\'une spécification hors de cette gamme{NB}?<br><em>Garland fabrique sur mesure.</em></h2>'),
@@ -178,13 +231,13 @@ def build():
         page = page.replace(old, new)
     # intro, CTA text and meta: match on the start so small EN edits don't break the build
     page = re.sub(r'<p class="page-intro">.*?</p>',
-                  '<p class="page-intro">Une sélection de la gamme Garland, classée par application. Demandez-nous d\'autres sections, longueurs et couleurs. '
-                  'Pour les fiches techniques ou les prix, utilisez le lien de demande sur chaque ligne.</p>', page, count=1)
+                  '<p class="page-intro">Les références Garland que nous chiffrons le plus souvent, classées par application. Les lignes avec une référence sont des produits standard. '
+                  'Les lignes marquées sur commande sont fabriquées en usine pour votre projet. Pour les fiches techniques ou les prix, utilisez le lien de demande sur chaque ligne.</p>', page, count=1)
     page = re.sub(r'(<div class="cta-band">.*?</h2>\n    )<p>.*?</p>',
                   lambda m: m.group(1) + "<p>Cette page présente une sélection. Dites-nous ce dont votre site a besoin et nous le trouverons dans la gamme complète, ou le fabriquerons. Nous répondons sous 24 heures.</p>",
                   page, count=1, flags=re.S)
     page = re.sub(r'<meta name="description" content="[^"]*" />',
-                  '<meta name="description" content="Câbles Garland pour les mines, le transport, les communications et la sécurité : câbles de tir, énergie, instrumentation, données, fibre, trafic, ferroviaire, alarme incendie et vidéosurveillance." />', page, count=1)
+                  '<meta name="description" content="Câbles Garland pour les mines, le transport, les communications et la sécurité : câbles de tir, énergie, instrumentation, données, fibre, radio, trafic, ferroviaire, alarme incendie et sécurité." />', page, count=1)
     open("fr/products.html", "w", encoding="utf-8").write(page)
     print("wrote fr/products.html")
 

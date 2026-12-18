@@ -74,14 +74,14 @@ T = {
     "LV and MV armoured power cable for mine and plant distribution, from Garland's partner Elegar-Kerpen.":
         "Câbles d'énergie armés BT et MT pour la distribution sur la mine et l'usine, de Elegar-Kerpen, partenaire de Garland.",
     "Instrumentation and control": "Instrumentation et contrôle",
-    "Screened and armoured pair and triad cable for process control and sensor loops. Includes ICON Flex, Chem and Arctic for harsh conditions.":
-        "Câbles à paires et triades, à écran et armés, pour le contrôle de procédé et les boucles de capteurs. Comprend ICON Flex, Chem et Arctic pour les conditions difficiles.",
+    "Screened pair and triad cable for process control and sensor loops. Armoured builds and ICON Flex, Chem and Arctic for harsh conditions.":
+        "Câbles à paires et triades à écran pour le contrôle de procédé et les boucles de capteurs. Versions armées et ICON Flex, Chem et Arctic pour les conditions difficiles.",
     "Data and networks": "Données et réseaux",
     "Screened multicore, multipair and Cat6A cable for SCADA and site communications.":
         "Câbles multiconducteurs, multipaires et Cat6A à écran pour le SCADA et les communications du site.",
     "Fibre backbone": "Dorsale fibre",
-    "Armoured industrial fibre, 6 to 144 fibres, single and multimode, for site-wide backbones.":
-        "Fibre industrielle armée, de 6 à 144 fibres, monomode et multimode, pour les dorsales de site.",
+    "Outdoor and armoured fibre, single and multimode, for site-wide backbones.":
+        "Fibre extérieure et armée, monomode et multimode, pour les dorsales de site.",
     "Control room": "Salle de contrôle",
     "Low smoke, zero halogen data cable and patch cords where the network comes together.":
         "Câbles de données et cordons de brassage sans halogène, là où le réseau se rejoint.",
