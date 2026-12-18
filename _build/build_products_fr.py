@@ -33,6 +33,12 @@ FAM_FR = {
    "Câble multipaire à conducteurs plus forts pour les longs parcours et les circuits de commande à courant plus élevé. Écran général en feuillard."),
  "ic-triad": ("Triades", "Instrumentation et contrôle : triades",
    "Câble à triades torsadées pour thermocouples, sondes RTD et boucles 4-20 mA."),
+ "ic-fieldbus": ("Bus de terrain et paire d'instrumentation", "Instrumentation et contrôle : bus de terrain et paire d'instrumentation",
+   "Câbles Belden pour réseaux Profibus et signaux d'instrumentation sur une paire, pour les listes de câbles qui imposent la marque."),
+ "jointing": ("Jonction et réparation", "Également fournis : jonction et réparation de câbles",
+   "Kits de jonction à résine, rubans et mastic 3M pour raccorder et réparer les câbles sur site. À garder en stock avec vos câbles."),
+ "connectivity": ("Connectique cuivre", "Également fournis : connectique cuivre",
+   "Embases, connecteurs et panneaux R&M pour raccorder les câbles Cat6 et Cat6A, dont des connecteurs montables sur site et un module sur rail DIN pour les armoires de commande."),
  "ic-armoured": ("Armé", "Instrumentation et contrôle : armé",
    "Câble à paires et triades armé en fils d'acier pour l'enfouissement, les parcours extérieurs, les mines souterraines et les usines chimiques. "
    "Fabriqué en usine selon votre liste de sections et d'écrans."),
@@ -108,6 +114,29 @@ ROW_FR = {
  "500m drums": "Tourets de 500 m",
  "RG59 coax + power composite for analogue CCTV": "Composite coaxial RG59 + alimentation pour vidéosurveillance analogique",
  # standard lines
+ "Belden 3079A, Profibus DP, 1 pair 22AWG, violet": "Belden 3079A, Profibus DP, 1 paire 22AWG, violet",
+ "Belden 8760, 1 pair 18AWG, foil screen, chrome sheath": "Belden 8760, 1 paire 18AWG, écran feuillard, gaine chrome",
+ "Belden 9841, RS485, 1 pair 24AWG": "Belden 9841, RS485, 1 paire 24AWG",
+ "Belden 9842, RS485, 2 pair 24AWG": "Belden 9842, RS485, 2 paires 24AWG",
+ "Belden 10GX Cat6A, F/FTP, LSZH, violet, 500m": "Belden 10GX Cat6A, F/FTP, sans halogène, violet, 500 m",
+ "3M Scotchcast resin joint kit, cable diameter 10 to 22mm": "Kit de jonction à résine 3M Scotchcast, diamètre de câble 10 à 22 mm",
+ "3M Scotchcast resin joint kit, cable diameter 12 to 25mm": "Kit de jonction à résine 3M Scotchcast, diamètre de câble 12 à 25 mm",
+ "3M Scotchcast resin joint kit, cable diameter 13 to 32mm": "Kit de jonction à résine 3M Scotchcast, diamètre de câble 13 à 32 mm",
+ "3M Scotch 23 rubber splicing tape, 25mm x 9.15m": "Ruban d'épissure caoutchouc 3M Scotch 23, 25 mm x 9,15 m",
+ "3M Scotch 70 self-fusing silicone tape, grey, 25mm x 9.15m": "Ruban silicone auto-amalgamant 3M Scotch 70, gris, 25 mm x 9,15 m",
+ "3M Scotchfil insulation putty, 38mm x 1.5m": "Mastic isolant 3M Scotchfil, 38 mm x 1,5 m",
+ "3M Scotch Super 33+ vinyl tape, black, 19mm x 20m": "Ruban vinyle 3M Scotch Super 33+, noir, 19 mm x 20 m",
+ "3M Scotch 27 glass cloth tape, white, 12mm x 20m": "Ruban toile de verre 3M Scotch 27, blanc, 12 mm x 20 m",
+ "3M Scotch 35 colour coding tape, 19mm x 20m (red, blue, green, white)": "Ruban de repérage 3M Scotch 35, 19 mm x 20 m (rouge, bleu, vert, blanc)",
+ "R&M Cat6A jack, RJ45, screened": "Embase R&M Cat6A, RJ45, blindée",
+ "R&M Cat6A jack, RJ45, unscreened": "Embase R&M Cat6A, RJ45, non blindée",
+ "R&M FM45 RJ45 plug, screened, field mountable": "Connecteur R&M FM45 RJ45, blindé, montable sur site",
+ "R&M FM45 ISO component-rated Cat6A plug": "Connecteur R&M FM45 Cat6A, certifié composant ISO",
+ "R&M 19-inch 1U patch panel, Cat6 and Cat6A": "Panneau de brassage R&M 19 pouces 1U, Cat6 et Cat6A",
+ "R&M DRM45 DIN rail module": "Module R&M DRM45 sur rail DIN",
+ "R&M keystone adapter, Cat6 and Cat6A": "Adaptateur keystone R&M, Cat6 et Cat6A",
+ "R&M surface box, 1 port, shuttered, white": "Boîtier en saillie R&M, 1 port, à obturateur, blanc",
+ "R&M surface box, 2 port, shuttered, white": "Boîtier en saillie R&M, 2 ports, à obturateur, blanc",
  "1RU sliding fibre panel (FOBOT), 24/48 fibres, black": "Tiroir optique coulissant 1U (FOBOT), 24/48 fibres, noir",
  "1RU fixed fibre panel (FOBOT), 24/48 fibres, black": "Tiroir optique fixe 1U (FOBOT), 24/48 fibres, noir",
  "Outdoor fibre wall box, 6 fibres, IP55": "Boîtier mural fibre extérieur, 6 fibres, IP55",
@@ -237,7 +266,7 @@ def build():
                   lambda m: m.group(1) + "<p>Cette page présente une sélection. Dites-nous ce dont votre site a besoin et nous le trouverons dans la gamme complète, ou le fabriquerons. Nous répondons sous 24 heures.</p>",
                   page, count=1, flags=re.S)
     page = re.sub(r'<meta name="description" content="[^"]*" />',
-                  '<meta name="description" content="Câbles Garland pour les mines, le transport, les communications et la sécurité : câbles de tir, énergie, instrumentation, données, fibre, radio, trafic, ferroviaire, alarme incendie et sécurité." />', page, count=1)
+                  '<meta name="description" content="Câbles Garland pour les mines, le transport, les communications et la sécurité : câbles de tir, énergie, instrumentation, données, fibre, radio, trafic, ferroviaire, alarme incendie et sécurité, ainsi que kits de jonction et connectique." />', page, count=1)
     open("fr/products.html", "w", encoding="utf-8").write(page)
     print("wrote fr/products.html")
 

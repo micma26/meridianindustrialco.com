@@ -86,7 +86,7 @@ T = {
     "Low smoke, zero halogen data cable and patch cords where the network comes together.":
         "Câbles de données et cordons de brassage sans halogène, là où le réseau se rejoint.",
     "Also supplied": "Également fournis",
-    "Racks, enclosures and splice closures": "Baies, coffrets et boîtiers d'épissure",
+    "Racks, enclosures, splice closures, jointing kits and connectivity": "Baies, coffrets, boîtiers d'épissure, kits de jonction et connectique",
     "Available with": "Disponible avec",
     "Steel-wire armour": "Armure en fils d'acier",
     "Fire rating": "Résistance au feu",

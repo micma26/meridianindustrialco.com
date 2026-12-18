@@ -1,5 +1,6 @@
 """Builds products.html for meridianindustrialco.com from the product data below."""
 from html import escape
+from urllib.parse import quote
 
 MAIL = "sales@meridianindustrialco.com"
 
@@ -19,7 +20,7 @@ APPS = [
 # Each family: anchor id, app id, short sidebar name, title, properties, description,
 # rows = standard lines with a part number (from Madison Express stocked list, 25 Nov 2026),
 # bto = lines built to order (no part number shown).
-# Only Garland lines go here. Third-party brands in the Madison stock list (3M, R&M, Belden) stay off the site.
+# Garland lines lead. Third-party lines (3M, R&M, Belden) resold via Madison Express are named at line level only, no logos.
 FAMILIES = [
     dict(id="blasting", app="blasting", side="Blasting cable", title="Blasting cable",
          props=[],
@@ -71,6 +72,12 @@ FAMILIES = [
                ("MCT7051S1000", "Multi-triad, 7/0.50mm, 1 triad, overall screen, PVC, 1000m"),
                ("MCT7056S500", "Multi-triad, 7/0.50mm, 6 triad, overall screen, PVC, 500m")],
          bto=["Multi-triad with individual and overall screen, for long runs in noisy plant areas"]),
+    dict(id="ic-fieldbus", app="ic", side="Fieldbus and instrument pair", title="Instrumentation and control: fieldbus and instrument pair",
+         props=[],
+         desc="Belden cable for Profibus networks and single-pair instrument signals, for cable schedules that name the brand.",
+         rows=[("3079A 0071000", "Belden 3079A, Profibus DP, 1 pair 22AWG, violet"),
+               ("8760 0601000", "Belden 8760, 1 pair 18AWG, foil screen, chrome sheath")],
+         bto=[]),
     dict(id="ic-armoured", app="ic", side="Armoured", title="Instrumentation and control: armoured",
          props=["Steel-wire armour"],
          desc="Steel-wire armoured pair and triad cable for burial, outdoor runs, underground mines and chemical plants. "
@@ -110,7 +117,9 @@ FAMILIES = [
                ("MJ3002BK305", "RS485, 2 pair 22AWG, screened, PVC, black, 305m"),
                ("MJ3000JF305", "RS485, 1 pair 22AWG, underground, black, 305m"),
                ("MJ3002JF305", "RS485, 2 pair 22AWG, underground, black, 305m"),
-               ("MJ9001HFGY305", "RS485, 1 pair 24AWG, screened, LSZH, grey, 305m")],
+               ("MJ9001HFGY305", "RS485, 1 pair 24AWG, screened, LSZH, grey, 305m"),
+               ("9841 0601000", "Belden 9841, RS485, 1 pair 24AWG"),
+               ("9842 0601000", "Belden 9842, RS485, 2 pair 24AWG")],
          bto=[]),
     dict(id="data-cat6a", app="data", side="Fire-rated Cat6A", title="Data and networks: fire-rated Cat6A",
          props=["Fire rating", "Low smoke, zero halogen"],
@@ -126,7 +135,8 @@ FAMILIES = [
                ("UFTPL6AHFGY305", "Cat6A, 4 pair, U/FTP, 23 AWG, LSZH, grey, 305m"),
                ("UTPL6AHFGY305A", "Cat6A, 4 pair, U/UTP, LSZH, grey, 305m"),
                ("SFTPL76AHFGY305", "Cat7 and Cat6A, S/FTP, 23 AWG, LSZH, grey, 305m"),
-               ("UTPL6HFGY305RBB", "Cat6, 4 pair, UTP, LSZH, grey, 305m")],
+               ("UTPL6HFGY305RBB", "Cat6, 4 pair, UTP, LSZH, grey, 305m"),
+               ("1685ENH.03500", "Belden 10GX Cat6A, F/FTP, LSZH, violet, 500m")],
          bto=[]),
     dict(id="data-external", app="data", side="External and armoured", title="Data and networks: external and armoured",
          props=["Water blocking", "Steel-wire armour"],
@@ -213,6 +223,32 @@ FAMILIES = [
                ("GDR45U800X1000FMD", "Server rack, 45RU, 800 x 1000mm, mesh front and rear")],
          bto=["Fibre splice closures, 24 to 1,152 fibres",
               "IP65 enclosures, rack mount or DIN rail, sized to order"]),
+    dict(id="jointing", app="hardware", side="Cable jointing and repair", title="Also supplied: cable jointing and repair",
+         props=[],
+         desc="3M resin joint kits, tapes and putty for jointing and repairing cable on site. Keep them on hand with your cable stock.",
+         rows=[("3M92-NBA1", "3M Scotchcast resin joint kit, cable diameter 10 to 22mm"),
+               ("3M92-NBA2", "3M Scotchcast resin joint kit, cable diameter 12 to 25mm"),
+               ("3M92-NBA3", "3M Scotchcast resin joint kit, cable diameter 13 to 32mm"),
+               ("3M23-25", "3M Scotch 23 rubber splicing tape, 25mm x 9.15m"),
+               ("3M70H", "3M Scotch 70 self-fusing silicone tape, grey, 25mm x 9.15m"),
+               ("3MSCOTCHFIL", "3M Scotchfil insulation putty, 38mm x 1.5m"),
+               ("3M33PLUS-20", "3M Scotch Super 33+ vinyl tape, black, 19mm x 20m"),
+               ("3M27", "3M Scotch 27 glass cloth tape, white, 12mm x 20m"),
+               ("3M35-RD", "3M Scotch 35 colour coding tape, 19mm x 20m (red, blue, green, white)")],
+         bto=[]),
+    dict(id="connectivity", app="hardware", side="Copper connectivity", title="Also supplied: copper connectivity",
+         props=[],
+         desc="R&M jacks, plugs and panels to terminate Cat6 and Cat6A cable, including field-mountable plugs and a DIN rail module for control panels.",
+         rows=[("R813505", "R&M Cat6A jack, RJ45, screened"),
+               ("R813507", "R&M Cat6A jack, RJ45, unscreened"),
+               ("R312231", "R&M FM45 RJ45 plug, screened, field mountable"),
+               ("R815651", "R&M FM45 ISO component-rated Cat6A plug"),
+               ("R813483", "R&M 19-inch 1U patch panel, Cat6 and Cat6A"),
+               ("R314000", "R&M DRM45 DIN rail module"),
+               ("R837034", "R&M keystone adapter, Cat6 and Cat6A"),
+               ("R795821", "R&M surface box, 1 port, shuttered, white"),
+               ("R795822", "R&M surface box, 2 port, shuttered, white")],
+         bto=[]),
     dict(id="traffic", app="transport", side="Loop detector and feeder", title="Traffic and rail: loop detector and feeder cable",
          props=["Water blocking"],
          desc="Cable for vehicle detection loops and traffic signals on roads, haul roads, gates and tunnel approaches.",
@@ -258,7 +294,7 @@ FAMILIES = [
 
 def enquire(part, desc):
     subj = part if part else desc
-    return f'<a href="mailto:{MAIL}?subject=Enquiry: {escape(subj, quote=True)}" class="enquire-link">Enquire</a>'
+    return f'<a href="mailto:{MAIL}?subject=Enquiry: {escape(quote(subj, safe=" ,./()-"), quote=True)}" class="enquire-link">Enquire</a>'
 
 
 def family_html(f):
@@ -526,7 +562,7 @@ PAGE = f"""<!DOCTYPE html>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Product Range | Meridian Industrial Co.</title>
-  <meta name="description" content="Garland cable for mining, transport, communications and security: blasting cable, power, instrumentation, data, fibre, radio, traffic, rail, fire alarm and security cable." />
+  <meta name="description" content="Garland cable for mining, transport, communications and security: blasting cable, power, instrumentation, data, fibre, radio, traffic, rail, fire alarm and security cable, plus jointing kits and connectivity." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
